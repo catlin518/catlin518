@@ -1,4 +1,4 @@
-# Kailin-Fang
+# Kailin Fang
 **Software Engineer · Backend Systems · Agentic AI**
 
 I build backend systems, AI-powered applications and financial technology solutions, with a focus on data integrity, system reliability and practical business applications.
