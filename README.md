@@ -4,7 +4,7 @@
  
 I build backend services and AI-powered applications for financial and business use cases, with an emphasis on transactional integrity, concurrency control and evaluated retrieval. My work spans payment processing, retrieval-augmented financial research and enterprise AI assessment.
  
-Based in London, UK · MSc Computer Science, University of Bristol · BA Accounting and Finance, University of Exeter · [Email](mailto:kfnora398@gmail.com) · [LinkedIn](www.linkedin.com/in/kf398)
+Based in London, UK · MSc Computer Science, University of Bristol · BA Accounting and Finance, University of Exeter · [Email](mailto:kfnora398@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kf398)
 Seeking **Graduate / Junior Software Engineering** roles across backend engineering, platform engineering, applied AI and financial technology.
  
 **Start here:** [Payment platform](https://github.com/YOUR_USERNAME/finflow) · [Financial RAG](https://github.com/YOUR_USERNAME/equity-research-rag) · [Enterprise AI assessment](https://github.com/YOUR_USERNAME/ascent)
@@ -25,7 +25,7 @@ A retrieval-augmented generation application for financial document analysis and
 **Python · FastAPI · Elasticsearch · DeepSeek · RAG**
 Evaluation is ongoing; cross-encoder reranking, source attribution and reproducible benchmarking are planned, not yet shipped. [Evaluation](https://github.com/YOUR_USERNAME/equity-research-rag#evaluation)
  
-### 3. [Ascent — Enterprise AI Assessment Platform](https://github.com/YOUR_USERNAME/ascent)
+### 3. [Ascent — Enterprise AI Assessment Platform](https://github.com/AI-sales-consultant/team)
  
 A client-oriented platform built with **Bright Evolve** that helps organisations evaluate their AI maturity and identify transformation opportunities. A configurable **seven-dimension weighted scoring engine** drives the assessment; recommendations use structured prompting, few-shot examples and **retrieval grounding**. My contributions: client communication, requirements analysis, scoring logic and AI integration.
  
@@ -36,7 +36,7 @@ Team client project; scores reflect questionnaire inputs and are guidance for di
  
 - **[WEAK UP](https://github.com/YOUR_USERNAME/weak-up)** — Social accountability app concept using behavioural incentives and AI-assisted verification to support consistent morning routines. *React Native · Expo · Product Design*
 - **[3D Aesthetic Visualisation](https://github.com/YOUR_USERNAME/3d-aesthetic)** — AI product concept for interactive 3D facial visualisation, improving communication between aesthetic practitioners and patients. *Product concept · Visual communication*
-- **[Skyblaze](https://github.com/YOUR_USERNAME/skyblaze)** — Collaborative browser game: interface development, interactive components and responsive layouts in a version-controlled team. *JavaScript · HTML · CSS · Git*
+- **[Skyblaze](https://github.com/UoB-COMSM0166/2025-group-24)** — Collaborative browser game: interface development, interactive components and responsive layouts in a version-controlled team. *JavaScript · HTML · CSS · Git*
  
 ## Technical Focus
  
