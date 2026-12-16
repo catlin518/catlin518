@@ -11,13 +11,14 @@ Seeking **Graduate / Junior Software Engineering** roles across backend engineer
  
 ## Featured Projects
  
-### 1. [FinFlow — Distributed Payment Platform](https://github.com/catlin518/finflow)
- 
-A payment backend for wallet management and transfers, built to keep balances correct under concurrent load. Transfers run inside **database transactions** with balance validation and structured exception handling; **pessimistic locking** with **deterministic lock ordering** prevents deadlocks when two transfers touch the same accounts.
- 
-**Java · Spring Boot · PostgreSQL · Spring Data JPA · REST APIs**<br>
-Concurrency behaviour is tested on a single PostgreSQL instance. Idempotent payment processing, event-driven architecture and distributed consistency are in progress, not yet implemented. [Design notes](https://github.com/YOUR_USERNAME/finflow#design)
- 
+### [FinFlow — Transactional Payment Platform](https://github.com/catlin518/finflow)
+
+A wallet-to-wallet payment backend built to keep balances correct under concurrent load. Transfers run in a single database transaction with balance validation; pessimistic row locking with consistent lock ordering prevents concurrent overdrafts and avoids deadlocks between opposing transfers. Idempotency keys, backed by a database unique constraint, ensure retried or concurrent duplicate requests never debit twice. Behaviour is verified with Mockito unit tests, MockMvc API tests and Testcontainers integration tests against real PostgreSQL, including concurrent-overdraft and duplicate-request scenarios, run in GitHub Actions CI.
+
+**Stack:** Java 21 · Spring Boot · PostgreSQL · Spring Data JPA · JUnit · Testcontainers · Docker · GitHub Actions
+
+*Event-driven processing (Kafka, transactional outbox) is planned for v2.* [Design notes →](https://github.com/catlin518/finflow#design-decisions)
+
 ### 2. [Equity Research RAG — Financial Knowledge Intelligence](https://github.com/YOUR_USERNAME/equity-research-rag)
  
 A retrieval-augmented generation application for financial document analysis and equity research. Combines **BM25** keyword retrieval and **semantic vector search** in **Elasticsearch**, with LLM-assisted question answering over the retrieved passages. A retrieval evaluation measures the relevance and ranking quality of what is returned.
