@@ -11,7 +11,7 @@ Seeking **Graduate / Junior Software Engineering** roles across backend engineer
  
 ## Featured Projects
  
-### 1. [FinFlow — Distributed Payment Platform](https://github.com/YOUR_USERNAME/finflow)
+### 1. [FinFlow — Distributed Payment Platform](https://github.com/catlin518/finflow)
  
 A payment backend for wallet management and transfers, built to keep balances correct under concurrent load. Transfers run inside **database transactions** with balance validation and structured exception handling; **pessimistic locking** with **deterministic lock ordering** prevents deadlocks when two transfers touch the same accounts.
  
